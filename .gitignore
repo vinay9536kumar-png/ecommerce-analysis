@@ -1,0 +1,5 @@
+data/
+.venv/
+.venv-1/
+cleaned/
+ecommerce.db
